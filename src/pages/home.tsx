@@ -129,7 +129,7 @@ export default function Home() {
 
 function PremiumSplitSection() {
   return (
-    <section className="h-screen relative w-full grid grid-cols-1 md:grid-cols-2">
+    <section className="h-full relative w-full grid grid-cols-1 md:grid-cols-2">
       {/* Left Image */}
       <div className="relative h-full w-full group">
         <img
